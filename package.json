@@ -1,0 +1,26 @@
+{
+  "private": true,
+  "name": "slot-vote",
+  "scripts": {
+    "test": "hardhat test",
+    "chain": "hardhat node --hostname 127.0.0.1",
+    "deploy": "hardhat run packages/hardhat/deploy.js --network localhost",
+    "start": "next dev packages/nextjs",
+    "build": "next build packages/nextjs --webpack",
+    "serve": "next start packages/nextjs",
+    "seed": "hardhat run packages/hardhat/seed.js --network localhost"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-ethers": "3.1.0",
+    "@tanstack/react-query": "5.90.5",
+    "@wagmi/core": "2.22.1",
+    "ethers": "6.15.0",
+    "hardhat": "2.26.3",
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "solc": "0.8.26",
+    "viem": "2.38.5",
+    "wagmi": "2.18.1"
+  }
+}
