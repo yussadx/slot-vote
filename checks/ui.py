@@ -14,7 +14,7 @@ with sync_playwright() as p:
     page.locator(".row").nth(1).click()
     page.evaluate("window.rejectVote=true")
     page.get_by_text("Проголосовать →").click()
-    expect(page.get_by_role("alert")).to_contain_text("отклонён")
+    expect(page.locator("aside[role=alert]")).to_contain_text("отклонён")
     page.evaluate("window.rejectVote=false")
     page.get_by_text("Проголосовать →").click()
     expect(page.get_by_role("status")).to_contain_text("Голос принят")
